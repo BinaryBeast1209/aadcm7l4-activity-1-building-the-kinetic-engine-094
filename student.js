@@ -1,0 +1,1 @@
+function movePlayer(dx, dy) { player.x += dx; player.y += dy; }\nfunction terrainSpeed() { return 0.5; }\nfunction collectItem(item) { player.items.push(item); }\nfunction levelUp() { player.level++; player.experience = 0; }\nfunction initPlayer() { player = { x: 0, y: 0, items: [], level: 1, experience: 0 }; }
